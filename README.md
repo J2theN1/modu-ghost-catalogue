@@ -1,5 +1,7 @@
 # MODU Ghost-Satellite Catalogue — GNSS Doppler Residual Observations
 
+> **Erratum (2026-12-25):** most `GHOST_CANDIDATE` rows (1,018 of 1,323 in v1.0.0/v1.1.0; 1,427 of 1,746 in v1.2.0) come from a reference-list lookup fault, not from measured residuals. See [ERRATUM-2026-12-25.md](ERRATUM-2026-12-25.md) and [erratum-affected-obs-ids.csv](erratum-affected-obs-ids.csv). Row totals are unchanged.
+
 **Frozen snapshot v1.2 · 2026-10-10T03:03:49Z → 2026-11-15T03:24:36Z ·
 Freeze instant 2026-11-15T03:29:04Z · Frozen rows 3,750,149**
 
